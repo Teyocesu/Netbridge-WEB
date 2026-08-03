@@ -1,8 +1,8 @@
 # NetBridge Solutions
 
-Static landing page for a university project presenting network-infrastructure services and solutions.
+Landing page estática para un proyecto universitario que presenta servicios y soluciones de infraestructura de red.
 
-## Stack
+## Tecnologías
 
 - HTML5
 - Tailwind CSS (CDN)
@@ -10,16 +10,16 @@ Static landing page for a university project presenting network-infrastructure s
 - AOS animations
 - Smooth Scroll
 
-## Run locally
+## Ejecutar localmente
 
-Open `index.html` in a modern browser, or serve the directory with any static HTTP server.
+Abrí `index.html` en un navegador moderno o serví el directorio con cualquier servidor HTTP estático.
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080`.
+Después, abrí `http://localhost:8080`.
 
-## License
+## Licencia
 
-Distributed under the [MIT License](LICENSE).
+Distribuido bajo la [licencia MIT](LICENSE).
